@@ -1,11 +1,11 @@
 # Mubasar Ibrar — Portfolio website
 
-Static HTML/CSS/JavaScript. No framework, npm, or build step required.
+Professional portfolio: [mubasar.github.io](https://mubasar.github.io/).
 
-## Publish on GitHub Pages
-1. Create a public repository named `Mubasar.github.io` (not the existing `Mubasar` profile repository).
-2. Upload `index.html` and the `assets` folder as-is to the repository root. Commit to `main`.
-3. Settings > Pages > Deploy from a branch > `main` > `/(root)` > Save.
-4. Open the published address displayed by GitHub Pages.
+Static HTML, CSS and JavaScript, hosted on GitHub Pages. Five commercial games, career history, technical capabilities and an exploratory research section. Commercial game assets and source code are not distributed here.
 
-For a local preview, open `index.html` in a browser. Three game images use external Google Play promotional screenshot URLs; if unavailable, graphic fallbacks appear. Truck/Jeep graphics are placeholders, not actual screenshots. Replace them with authorized screenshots when available. The included public CV omits personal phone and email.
+## Deployment
+
+Upload the contents of this directory to the root of `Mubasar.github.io` on `main`. Keep `assets/` intact. Existing Pages settings remain unchanged.
+
+The public CV from the previous version is retained. Profile imagery uses the GitHub avatar URL with a local diagram fallback. Three game preview URLs are retained; truck and jeep link to their official store listings rather than using fabricated screenshots. Confirm per-game contributions before expanding the case studies. Replace remote images with authorized local copies when available.
